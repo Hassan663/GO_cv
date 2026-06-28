@@ -817,6 +817,88 @@ const CSS = `
 .cvm .reset-ok svg{color:#34F5C5;flex-shrink:0;margin-top:1px}
 
 @media (prefers-reduced-motion:reduce){.cvm *,.cvm *::before,.cvm *::after,.cvm::before,.cvm::after{animation:none!important;transition:none!important}}
+
+/* ════════ MOBILE RESPONSIVE REFINEMENTS ════════ */
+/* tablets / large phones */
+@media (max-width:760px){
+  .cvm .land{padding:0 18px 50px}
+  .cvm .ltpls{grid-template-columns:repeat(3,1fr)}
+  .cvm .lfinal-card{padding:46px 22px}
+  .cvm .topbar{padding:0 18px}
+  .cvm .stepper{padding:13px 16px}
+  .cvm .build-foot{padding:13px 18px}
+  .cvm .pv-bar{padding:12px 16px}
+  .cvm .pv-stage{padding:24px 14px}
+  .cvm .shared-body{padding:24px 14px 60px}
+}
+/* phones */
+@media (max-width:640px){
+  /* landing */
+  .cvm .land{padding:0 15px 44px}
+  .cvm .lnav{padding:13px 0}
+  .cvm .lnav-brand{font-size:15px;gap:8px}
+  .cvm .lnav-act{gap:7px}
+  .cvm .lnav-act .btn{height:38px;padding:0 12px;font-size:13px}
+  .cvm .lhero{padding:12px 0;gap:20px}
+  .cvm .lhero-r{min-height:200px}
+  .cvm .lsub{font-size:15px}
+  .cvm .lcta{gap:10px}
+  .cvm .lcta .btn.lg{height:46px;font-size:14px;flex:1 1 100%}
+  .cvm .ltrust{justify-content:center;text-align:center}
+  .cvm .lstats{grid-template-columns:repeat(2,1fr);gap:12px;padding:18px}
+  .cvm .lstat-n{font-size:22px}
+  .cvm .lsec{padding:46px 0 10px}
+  .cvm .ltpls{grid-template-columns:repeat(2,1fr);gap:12px}
+  .cvm .lfinal{padding:50px 0 22px}
+  .cvm .lfinal-card{padding:38px 20px}
+  /* app chrome */
+  .cvm .topbar{height:auto;min-height:56px;padding:11px 15px;flex-wrap:wrap;gap:10px}
+  .cvm .tb-title{font-size:16px}
+  .cvm .tb-title small{font-size:11px}
+  .cvm .pad{padding:18px 14px}
+  .cvm .form-col{padding:20px 14px}
+  .cvm .build-foot{padding:12px 15px}
+  .cvm .stepper{padding:12px 14px}
+  /* dashboard */
+  .cvm .dash-hero{padding:20px 18px}
+  .cvm .dash-hero h1{font-size:21px}
+  .cvm .cv-grid{grid-template-columns:1fr}
+  .cvm .new-card{min-height:180px}
+  /* templates gallery */
+  .cvm .tpl-grid{grid-template-columns:1fr}
+  /* builder */
+  .cvm .step-head h2{font-size:22px}
+  .cvm .card{padding:16px}
+  .cvm .ai-card{padding:18px}
+  .cvm .seg,.cvm .pv-switch,.cvm .swatches{flex-wrap:wrap}
+  /* preview / export bar + shared bar */
+  .cvm .pv-bar{padding:11px 14px;gap:10px}
+  .cvm .pv-actions{gap:8px}
+  .cvm .pv-stage{padding:18px 10px}
+  .cvm .shared-bar{padding:11px 16px;gap:10px}
+  .cvm .shared-body{padding:20px 10px 50px}
+  /* auth */
+  .cvm .auth-pane{padding:28px 16px}
+  .cvm .auth-hero h1{font-size:32px}
+  /* CV sheet — scale the fixed 760px A4 page to fit the viewport (screen only, never print) */
+  @media screen{
+    .cvm .pv-stage .cv-sheet,.cvm .shared-body .cv-sheet{zoom:.46}
+    .cvm .live-frame .cv-sheet{zoom:.42}
+  }
+}
+/* small phones */
+@media (max-width:430px){
+  .cvm .lh1{font-size:32px}
+  .cvm .ltpls{grid-template-columns:repeat(2,1fr)}
+  .cvm .lstats{padding:16px}
+  .cvm .lnav-act .btn{padding:0 11px}
+  .cvm .pw-rules{grid-template-columns:1fr}
+  .cvm .auth-hero h1{font-size:28px}
+  @media screen{
+    .cvm .pv-stage .cv-sheet,.cvm .shared-body .cv-sheet{zoom:.4}
+    .cvm .live-frame .cv-sheet{zoom:.36}
+  }
+}
 `;
 
 /* ───── AI helper ───── */
